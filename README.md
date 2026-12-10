@@ -5,5 +5,10 @@ Este projeto temcomo propósito simular atauqes de força bruta com Medusa em am
 ## Ambiente e Topologia
 Neste projeto foram usadas ferramentas como VirtualBox com Metasploitable2 e Kali Linux para emular a máquina atacante e a máquina vítima; DVWA para simular ataque à formulário web, enum4linux para enumerar usuários e Medusa sendo a ferramenta principal para os ataques Brute Force.
 
-##Wordlists
+## Wordlists
 As Wordlists foram criadas através de comandos, levando em consideração usuarios e senhas mais usados; pode-se encontrá-las na pasta [wordlists](./wordlists/)
+
+# Execução dos Ataques
+# 1 ftp Medusa
+Para a preparação do ataque, foi feita uma verificação de ping para o ip da máquina vítima.
+![ping](./images/preparacaoping.png)
