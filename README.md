@@ -1,2 +1,5 @@
-# desafio-de-projeto-brute-force
-Desafio de Projeto de Brute Force da DIO, nele foi usado ferramentas como Medusa para simular ataques brute force à uma máquina virtual e à um formulário web
+# Desafio de projeto de Brute Force
+Este projeto temcomo propósito simular atauqes de força bruta com Medusa em ambiente controlado e propor mitigações.
+Todos os testes foram feitos em laboratório local(VMs isoladas).
+
+## Ambiente e Topologia
