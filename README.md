@@ -11,7 +11,7 @@ As Wordlists foram criadas através de comandos, levando em consideração usuar
 # Execução dos Ataques
 # 1 ftp Medusa
 Para a preparação do ataque, foi feita uma verificação de ping para o ip da máquina vítima.
-![ping](./images/preparacao/ping.png)
-Após a verificação bem-sucedida, foram criadas as wordlists "users.txt" e "pass.txt".
-![users](./images/preparacao/wordlist-users.png)
+![ping](./images/preparacao/ping.png)\
+Após a verificação bem-sucedida, foram criadas as wordlists "users.txt" e "pass.txt".\
+![users](./images/preparacao/wordlist-users.png)\
 ![pass](./images/preparacao/wordlist-senhas.png)
