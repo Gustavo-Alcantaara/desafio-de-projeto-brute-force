@@ -34,4 +34,17 @@ Após encontrar a credencial correta, foi feita uma verificação de autenticaç
 
 # 3 smb spraying
 Como preparação para o ataque, foi usado o __enum4linux__, para enumerar possíveis usuarios
-![enum4linux](./images/03-smb-spraying/)
+![enum4linux](./images/03-smb-spraying/enumeracao-users.png)\
+Após a enumeração foram criadas as wordlists [smb_users.txt](./wordlists/smb_users.txt) e [senhas_spray.txt](./wordlists/senhas_spray.txt)
+![smb_users](./images/03-smb-spraying/wordlist-users-spray.png)\
+![senhas_spray](./images/03-smb-spraying/wordlist-senhas-spray.png)\
+Após isso, a Medusa foi utilizada para fazer um ataque de Spraying que consiste em testa senhas comum para múltiplos usuários.
+foi utilizado o comando
+```
+medusa -h 192.168.56.102 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 50
+```
+![medusa3](./images/03-smb-spraying/medusa.png)\
+Após encontrar a credencial correta, foi feita uma autenticação.
+![autenticacao3](./images/03-smb-spraying/autenticacao.png)/
+
+
