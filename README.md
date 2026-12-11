@@ -9,7 +9,7 @@ Neste projeto foram usadas ferramentas como VirtualBox com Metasploitable2 e Kal
 As Wordlists foram criadas através de comandos, levando em consideração usuarios e senhas mais usados; pode-se encontrá-las na pasta [wordlists](./wordlists/)
 
 # Execução dos Ataques
-## 1 ftp Medusa
+# 1 ftp Medusa
 Para a preparação do ataque, foi feita uma verificação de ping para o ip da máquina vítima.
 ![ping](./images/preparacao/ping.png)\
 Após a verificação bem-sucedida, foram criadas as wordlists "users.txt" e "pass.txt".\
@@ -19,8 +19,9 @@ Após isso, a Medusa foi utilizada para fazer o ataque de Brute Force, com o com
 ```
 medusa -h 192.168.56.102 -U users.txt -P pass.txt -M ftp -t 6
 ```
-![medusa1](./images/01-ftp-medusa/medusa.png)
+![medusa1](./images/01-ftp-medusa/medusa.png)\
 Após encontrar credenciais válidas, foi feita uma verificação de autenticação das credenciais pelo próprio serviço ftp.\
 ![autennticacao1](./images/01-ftp-medusa/autenticacao.png)
 
-## 2 dvwa brute force
+# 2 dvwa brute force
+Neste ataque as wordlists [users.txt](./wordlists/users.txt) e [pass.txt](./worldists/pass.txt) foram reutilizadas.
