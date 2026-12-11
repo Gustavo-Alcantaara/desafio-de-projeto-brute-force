@@ -14,4 +14,9 @@ Para a preparação do ataque, foi feita uma verificação de ping para o ip da 
 ![ping](./images/preparacao/ping.png)\
 Após a verificação bem-sucedida, foram criadas as wordlists "users.txt" e "pass.txt".\
 ![users](./images/preparacao/wordlist-users.png)\
-![pass](./images/preparacao/wordlist-senhas.png)
+![pass](./images/preparacao/wordlist-senhas.png)\
+Após isso, a Medusa foi utilizada para fazer o ataque de Brute Force, com o comando:
+```
+medusa -h 192.168.56.102 -U users.txt -P pass.txt -M ftp -t 6
+```
+![medusa1](./images/01-ftp-medusa/medusa.png)\
