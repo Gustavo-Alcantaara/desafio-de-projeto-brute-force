@@ -27,9 +27,11 @@ Após encontrar credenciais válidas, foi feita uma verificação de autenticaç
 Neste ataque as wordlists [users.txt](./wordlists/users.txt) e [pass.txt](./worldists/pass.txt) foram reutilizadas.
 Para começar, foi feito um estudo do formulário da página __dvwa__. Foi feita uma análise de campos a serem preenchidos, e de respostas à credenciais erradas.
 Após a análise, a Medusa foi novamente utilizada para fazer verificações de credenciais até encontrar uma combinação que funcionasse.
-![medusa2](./images/02-dvwa-brute-force/medusa2.png)/
+![medusa2](./images/02-dvwa-brute-force/medusa2.png)\
 Após encontrar a credencial correta, foi feita uma verificação de autenticação.
 ![autenticação2](./images/02-dvwa-brute-force/autenticacao.png)\
-![acesso](./images/02-dvwa-brute-force/acesso.png)\
+![acesso](./images/02-dvwa-brute-force/acesso.png)
 
-# 3
+# 3 smb spraying
+Como preparação para o ataque, foi usado o __enum4linux__, para enumerar possíveis usuarios
+![enum4linux](./images/03-smb-spraying/)
