@@ -1,5 +1,5 @@
 # Desafio de projeto de Brute Force
-Este projeto temcomo propósito simular atauqes de força bruta com Medusa em ambiente controlado e propor mitigações.\
+Este projeto tem como propósito simular ataques de força bruta com Medusa em ambiente controlado e propor mitigações.\
 *Todos os testes foram feitos em laboratório local(VMs isoladas).*
 
 ## Ambiente e Topologia
@@ -12,3 +12,6 @@ As Wordlists foram criadas através de comandos, levando em consideração usuar
 # 1 ftp Medusa
 Para a preparação do ataque, foi feita uma verificação de ping para o ip da máquina vítima.
 ![ping](./images/preparacao/ping.png)
+Após a verificação bem-sucedida, foram criadas as wordlists "users.txt" e "pass.txt".
+![users](./images/preparacao/wordlist-users.png)
+![pass](./images/preparacao/wordlist-senhas.png)
